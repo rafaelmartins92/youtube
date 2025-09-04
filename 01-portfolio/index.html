@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="assets/images/icon.png" rel="icon" />
+    <title>Rafael Martins | Portfolio</title>
+</head>
+
+<body>
+    <header>
+        <div class="container flex-row">
+            <img class="logo" src="assets/images/logo.webp" alt="Rafael Martins Logo">
+            <nav>
+                <ul>
+                    <li><a href="/">Home</li></a>
+                    <li><a href="/">Sobre Mim</li></a>
+                    <li><a href="/">Tecnologias</li></a>
+                    <li><a href="/">Projetos</li></a>
+                    <li><a href="/">Contatos</li></a>
+                    <li><a href="/">Redes Sociais</li></a>
+                </ul>
+            </nav>
+            <a class="button" href="/">Currículo</a>
+        </div>
+    </header>
+    <main>
+        <section class="s-hero">
+            <div class="container flex-row flex-col-mobile">
+                <hgroup class="hero-copy">
+                    <h1>Prazer,</br> Eu sou o Rafael!</h1>
+                    <p class="b1">Desenvolvedor Front-end</p>
+                    <a class="button" href="/">Vamos conversar?!</a>
+                </hgroup>
+                <img src="/assets/images/hero-image.webp" alt="Ilustração de um rapaz mexendo no computador">
+            </div>
+        </section>
+        <section class="s-about">
+            <div class="container flex-row flex-col-mobile">
+                <img src="/assets/images/about-image.webp"
+                    alt="Ilustração de um mão mexendo em um teclado com ilustrações de telas na frente">
+                <div class="copy">
+                    <p class="b2">Atualmente estou atuando como Desenvolvedor Front-end React JS.</p>
+                    <p class="b2">Cursando Análise e Desenvolvimento de Sistemas na UNIP, formado em Engenharia
+                        Elétrica.
+                    </p>
+                    <p class="b2">Aluno do Boot Camp GoStack da Rocketseat. Venho criando projetos com as tecnologias:
+                    </p>
+                    <p class="b2 bold">HTML, CSS, Styled-Components, Material-UI, JavaScript, TypeScript, React JS, Next
+                        JS,
+                        React Native, Node.js e Figma</p>
+                    <a href="/" class="button">Confira meu CV</a>
+                </div>
+            </div>
+        </section>
+        <section class="s-techs">
+            <div class="container">
+                <hgroup>
+                    <h2>Tecnologias</h2>
+                    <h3>Confira as tecnologias que mais utilizo</h3>
+                </hgroup>
+                <div class="cards">
+                    <div class="card">
+                        <img src="/assets/icons/html.svg" alt="Icone HTML">
+                        <h4>HTML</h4>
+                        <p class="b2">HTML é uma linguagem de marcação utlizada na construção de páginas web</p>
+                    </div>
+                    <div class="card">
+                        <img src="/assets/icons/css.svg" alt="Icone CSS">
+                        <h4>CSS</h4>
+                        <p class="b2">O CSS define como serão exibidos os elementos contidos no código</p>
+                    </div>
+                    <div class="card">
+                        <img src="/assets/icons/javascript.svg" alt="Icone JavaScript">
+                        <h4>JavaScript</h4>
+                        <p class="b2">Uma das linguagens de programação mais utilizadas hoje em dia</p>
+                    </div>
+                    <div class="card">
+                        <img src="/assets/icons/node.svg" alt="Icone Node.js">
+                        <h4>Node.js</h4>
+                        <p class="b2">Com essa tecnologia podemos criar desde sites até APIs diretamente do servidor</p>
+                    </div>
+                    <div class="card">
+                        <img src="/assets/icons/react.svg" alt="Icone React JS">
+                        <h4>React JS</h4>
+                        <p class="b2">Biblioteca usada para construir interface de usuário (UI)</p>
+                    </div>
+                    <div class="card">
+                        <img src="/assets/icons/react.svg" alt="Icone React Native">
+                        <h4>React Native</h4>
+                        <p class="b2">Framework para desenvolvimento de aplicativos para Android e iOS de forma nativa
+                        </p>
+                    </div>
+                    <div class="card">
+                        <img src="/assets/icons/bootstrap.svg" alt="Icone Bootstrap">
+                        <h4>Bootstrap</h4>
+                        <p class="b2">Framework com código fonte aberto para desenvolvimento Front-end</p>
+                    </div>
+                    <div class="card">
+                        <img src="/assets/icons/figma.svg" alt="Icone Figma">
+                        <h4>Figma</h4>
+                        <p class="b2">É um editor gráfico de vetor e prototipagem de projetos de design</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="s-projects">
+            <div class="container">
+                <hgroup>
+                    <h2>Projetos</h2>
+                    <h3>Confira meus projetos</h3>
+                </hgroup>
+
+                <div class="filters">
+                    <input type="radio" name="project-type" id="all" checked />
+                    <label for="all">Todos</label>
+                    <input type="radio" name="project-type" id="html" />
+                    <label for="html">HTML</label>
+                    <input type="radio" name="project-type" id="javascript" />
+                    <label for="javascript">JavaScript</label>
+                    <input type="radio" name="project-type" id="react" />
+                    <label for="react">React JS</label>
+                    <input type="radio" name="project-type" id="next" />
+                    <label for="next">Next JS</label>
+                    <input type="radio" name="project-type" id="rn" />
+                    <label for="rn">React Native</label>
+                </div>
+
+                <div class="projects">
+                    <div class="project react">
+                        <img src="https://ik.imagekit.io/rafaelmartins/Portfolio/portfolio-scene---pokky_2x_OqdY5fgFC.png"
+                            alt="">
+                        <div class="project-infos">
+                            <a href="/" target="_blank">
+                                <img src="/assets/icons/github.svg" alt="Icone Github">
+                            </a>
+                            <h4>Pokky</h4>
+                            <p>React JS</p>
+                        </div>
+                    </div>
+                    <div class="project react">
+                        <img src="https://ik.imagekit.io/rafaelmartins/Portfolio/portfolio-scene---linkedin---redux_2x_5u2fRQ2-T.png"
+                            alt="">
+                        <div class="project-infos">
+                            <a href="/" target="_blank">
+                                <img src="/assets/icons/github.svg" alt="Icone Github">
+                            </a>
+                            <h4>Linkedin - Redux</h4>
+                            <p>React JS</p>
+                        </div>
+                    </div>
+                    <div class="project html">
+                        <img src="https://ik.imagekit.io/rafaelmartins/Portfolio/portfolio-scene---discord-webpage_2x_9L6bH226n.png"
+                            alt="">
+                        <div class="project-infos">
+                            <a href="/" target="_blank">
+                                <img src="/assets/icons/github.svg" alt="Icone Github">
+                            </a>
+                            <h4>Discord Webpage</h4>
+                            <p>HTML</p>
+                        </div>
+                    </div>
+                    <div class="project html">
+                        <img src="https://ik.imagekit.io/rafaelmartins/Portfolio/portfolio-scene---spiderman_2x_TL0XAOrr9.png"
+                            alt="">
+                        <div class="project-infos">
+                            <a href="/" target="_blank">
+                                <img src="/assets/icons/github.svg" alt="Icone Github">
+                            </a>
+                            <h4>Spider-man: Miles Morales</h4>
+                            <p>HTML</p>
+                        </div>
+                    </div>
+                    <div class="project next">
+                        <img src="https://ik.imagekit.io/rafaelmartins/Portfolio/portfolio-scene---moveit_2x_UBXTY93fkq.png"
+                            alt="">
+                        <div class="project-infos">
+                            <a href="/" target="_blank">
+                                <img src="/assets/icons/github.svg" alt="Icone Github">
+                            </a>
+                            <h4>Move.it</h4>
+                            <p>Next JS</p>
+                        </div>
+                    </div>
+                    <div class="project javascript">
+                        <img src="https://ik.imagekit.io/rafaelmartins/Portfolio/portfolio-scene---flappy-superman_2x_k4k0tZ8Ei.png"
+                            alt="">
+                        <div class="project-infos">
+                            <a href="/" target="_blank">
+                                <img src="/assets/icons/github.svg" alt="Icone Github">
+                            </a>
+                            <h4>Flappy Superman</h4>
+                            <p>JavaScript</p>
+                        </div>
+                    </div>
+                    <div class="project react rn">
+                        <img src="https://ik.imagekit.io/rafaelmartins/Portfolio/portfolio-scene---gobarber_2x_iO5PPshk5.png"
+                            alt="">
+                        <div class="project-infos">
+                            <a href="/" target="_blank">
+                                <img src="/assets/icons/github.svg" alt="Icone Github">
+                            </a>
+                            <h4>GoBarber</h4>
+                            <p>React JS / React Native</p>
+                        </div>
+                    </div>
+                    <div class="project react rn">
+                        <img src="https://ik.imagekit.io/rafaelmartins/Portfolio/portfolio-scene---ecoleta_2x_hkH-nufjT.png"
+                            alt="">
+                        <div class="project-infos">
+                            <a href="/" target="_blank">
+                                <img src="/assets/icons/github.svg" alt="Icone Github">
+                            </a>
+                            <h4>Ecoleta</h4>
+                            <p>React JS / React Native</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="s-contacts">
+            <div class="container">
+                <hgroup>
+                    <h2>Contatos</h2>
+                    <h3>Entre em contato para começarmos</h3>
+                </hgroup>
+                <div class="contacts-infos">
+                    <div class="info">
+                        <div class="icon">
+                            <img src="/assets/icons/location.svg" alt="Icone Localização">
+                        </div>
+                        <div class="copy">
+                            <h4>Localização:</h4>
+                            <p>Santos - SP, Brasil</p>
+                        </div>
+                    </div>
+                    <div class="info">
+                        <div class="icon">
+                            <img src="/assets/icons/email.svg" alt="Icone Email">
+                        </div>
+                        <div class="copy">
+                            <h4>Email:</h4>
+                            <p>rafael.martins92@oulook.com</p>
+                        </div>
+                    </div>
+                    <div class="info">
+                        <div class="icon">
+                            <img src="/assets/icons/whatsapp.svg" alt="Icone Whatsapp">
+                        </div>
+                        <div class="copy">
+                            <h4>Telefone:</h4>
+                            <p>(13) 99176-7699</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="s-socials">
+            <div class="container">
+                <hgroup>
+                    <h2>Redes sociais</h2>
+                    <h3>Onde me encontrar</h3>
+                </hgroup>
+                <div class="socials-links">
+                    <a href="/" target="_blank">
+                        <img src="/assets/icons/github.svg" alt="Icone Github">
+                    </a>
+                    <a href="/" target="_blank">
+                        <img src="/assets/icons/instagram.svg" alt="Icone Instagram">
+                    </a>
+                    <a href="/" target="_blank">
+                        <img src="/assets/icons/linkedin.svg" alt="Icone Linkedin">
+                    </a>
+                    <a href="/" target="_blank">
+                        <img class="no-filter" src="/assets/icons/medium.svg" alt="Icone Medium">
+                    </a>
+                    <a href="/" target="_blank">
+                        <img src="/assets/icons/whatsapp.svg" alt="Icone Whatsapp">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p> © Copyright <strong>Rafael Martins</strong> 2021</p>
+        </div>
+    </footer>
+</body>
+
+</html>
